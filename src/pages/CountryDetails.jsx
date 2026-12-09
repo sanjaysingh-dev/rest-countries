@@ -7,7 +7,7 @@ const CountryDetails = ({ darkMode, setDarkMode }) => {
   const { id } = useParams();
   const navigate = useNavigate();
 
-  const country = data.data.objects.find((item) => item.uuid === id);
+  const country = data.find((item) => item.uuid === id);
 
   if (!country) {
     return (
@@ -47,7 +47,7 @@ const CountryDetails = ({ darkMode, setDarkMode }) => {
   const borderCountries =
     country.borders
       ?.map((borderCode) =>
-        data.data.objects.find((item) => item.codes?.alpha_3 === borderCode),
+        data.find((item) => item.codes?.alpha_3 === borderCode),
       )
       .filter(Boolean) || [];
 

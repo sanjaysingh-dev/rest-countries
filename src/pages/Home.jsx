@@ -9,7 +9,7 @@ const Home = () => {
   const [searchCountry, setSearchCountry] = useState("");
   const [darkMode, setDarkMode] = useState(false);
 
-  const countries = data.data.objects;
+  const countries = data;
 
   const filteredCountries = countries.filter((country) => {
     const matchesRegion =
