@@ -32,7 +32,7 @@ Users can:
 
 Solution URL: https://github.com/sanjaysingh-dev/country-explorer
 
-Live Site URL: Add your live site URL here.
+Live Site URL: https://rest-countries-peach-xi.vercel.app/
 
 ## My process
 
