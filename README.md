@@ -1,16 +1,83 @@
-# React + Vite
+# Country Explorer
 
-This template provides a minimal setup to get React working in Vite with HMR and some Oxlint rules.
+## Table of Contents
 
-Currently, two official plugins are available:
+- [Country Explorer](#country-explorer)
+  - [Table of Contents](#table-of-contents)
+  - [Overview](#overview)
+    - [The project](#the-project)
+    - [Links](#links)
+  - [My process](#my-process)
+    - [Built with](#built-with)
+    - [What I learned](#what-i-learned)
+    - [Continued development](#continued-development)
+    - [Useful resources](#useful-resources)
+  - [Author](#author)
+  - [Acknowledgments](#acknowledgments)
 
-- [@vitejs/plugin-react](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react) uses [Oxc](https://oxc.rs)
-- [@vitejs/plugin-react-swc](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react-swc) uses [SWC](https://swc.rs/)
+## Overview
 
-## React Compiler
+### The project
 
-The React Compiler is not enabled on this template because of its impact on dev & build performances. To add it, see [this documentation](https://react.dev/learn/react-compiler/installation).
+A country exploration application built using React and Tailwind CSS.
 
-## Expanding the Oxlint configuration
+Users can:
+- Browse different countries.
+- View detailed country information.
+- Search and filter countries.
+- Navigate between countries.
+- Switch between light and dark mode.
 
-If you are developing a production application, we recommend using TypeScript with type-aware lint rules enabled. Check out the [TS template](https://github.com/vitejs/vite/tree/main/packages/create-vite/template-react-ts) for information on how to integrate TypeScript and Oxlint's TypeScript related rules in your project.
+### Links
+
+Solution URL: https://github.com/sanjaysingh-dev/country-explorer
+
+Live Site URL: Add your live site URL here.
+
+## My process
+
+### Built with
+
+- HTML5
+- Tailwind CSS
+- JavaScript
+- React
+- React Router
+- React Hooks
+- Vite
+
+### What I learned
+
+While building this project, I learned how to:
+
+- Create reusable React components.
+- Pass data using props.
+- Manage state using `useState`.
+- Navigate between pages using React Router.
+- Display and filter data dynamically.
+- Implement light and dark mode.
+
+### Continued development
+
+In future projects, I would like to focus on:
+
+- Improving my React fundamentals.
+- Building projects independently.
+- Working with APIs.
+- Writing cleaner and reusable code.
+- Improving responsive designs.
+
+### Useful resources
+
+- [React Documentation](https://react.dev/)
+- [React Router Documentation](https://reactrouter.com/)
+- [Tailwind CSS Documentation](https://tailwindcss.com/docs)
+- [MDN Web Docs](https://developer.mozilla.org/)
+
+## Author
+
+**Sanjay Singh**
+
+## Acknowledgments
+
+This project was developed as part of my frontend development learning journey at MountBlue, where I practised React and Tailwind CSS through hands-on projects.

@@ -1,13 +1,16 @@
 import React from "react";
+import { useNavigate } from "react-router-dom";
 
 const Card = ({ data, darkMode }) => {
+  const navigate = useNavigate();
+
   return (
     <div
       className={`w-full max-w-[264px] overflow-hidden shadow-sm rounded-md ${
         darkMode ? "bg-gray-800 text-white" : "bg-white text-gray-900"
-      }`}
+      }  cursor-pointer`}
+      onClick={() => navigate("/country/" + data.uuid)}
     >
-      {/* Flag */}
       <div
         className={`w-full h-40 ${darkMode ? "bg-gray-700" : "bg-gray-100"}`}
       >
@@ -24,7 +27,6 @@ const Card = ({ data, darkMode }) => {
         )}
       </div>
 
-      {/* Country Information */}
       <div className="p-6 min-h-[176px]">
         <h2 className="text-lg font-bold mb-4">
           {data.names?.common || "Unknown Country"}
@@ -36,7 +38,7 @@ const Card = ({ data, darkMode }) => {
           }`}
         >
           <p>
-            <span className="font-medium">Population:</span>{" "}
+            <span className="font-medium">Population:</span>
             {data.population?.toLocaleString("en-IN") || "N/A"}
           </p>
 
