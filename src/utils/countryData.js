@@ -1,3 +1,5 @@
+const API_KEY = import.meta.env.VITE_API_KEY;
+
 const offsets = [0, 100, 200];
 
 const responses = await Promise.all(
@@ -6,7 +8,7 @@ const responses = await Promise.all(
       `https://api.restcountries.com/countries/v5?limit=100&offset=${offset}`,
       {
         headers: {
-          Authorization: "Bearer rc_live_8d7c546fcb31469790e1660bbe0401b8",
+          Authorization: `Bearer ${API_KEY}`,
         },
       },
     ).then((res) => res.json()),
